@@ -133,7 +133,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/load%20graph.jpeg)
 **Figure 6:** Load regulation characteristics
-![image]()
+![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/output.jpeg)
 ## RESULT
 
 Thus, the Zener diode was used as a voltage regulator, and its line regulation and load regulation characteristics were obtained.
