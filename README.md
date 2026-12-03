@@ -67,7 +67,7 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### B. Load regulation
 
-![image]()
+![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/load%20circuit.jpeg)
 
 **Figure 2:** Zener voltage regulator – load regulation
 
@@ -125,7 +125,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/load%20circuit.jpeg)
+![image]()
 
 **Figure 5:** Line regulation characteristics
 
