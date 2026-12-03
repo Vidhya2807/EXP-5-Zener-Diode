@@ -99,7 +99,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 | 4 |+15.0 |+5.17 |
 | 5 |+16.0 |+5.18 |
 | 6 |+17.0 |+5.19 |
-![image]()
+![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/1st.jpeg)
 
 ### B. Load regulation (Vin = ________ V, constant; VNL = ________ V)
 
