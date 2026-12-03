@@ -111,7 +111,7 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 | 4 |400 Ω |+5.20 |
 | 5 |500 Ω|+5.20 |
 | 6 |600 Ω |+5.21 |
-![image]()
+![image](https://github.com/Vidhya2807/EXP-5-Zener-Diode/blob/main/2nd.jpeg)
 
 ## FORMULAE
 
